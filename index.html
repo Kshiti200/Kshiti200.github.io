@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kshitija Chature portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for an AI and data science engineering student. It presents projects in explainable deep learning, machine learning and generative AI, along with skills, internship, education and contact links. Always-light, clean layout with a teal accent and an illustrated hero showing an X-ray heat map and a verified land document. Also known as a developer portfolio or personal website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0e1517);--soft:light-dark(#e8f5f2,#13262a);--ink:light-dark(#15191c,#e9efee);--mut:light-dark(#4f5b60,#a7b5b8);--acc:light-dark(#0b6e6e,#4fd1c1);--warm:light-dark(#f2643d,#ff8a66);--line:light-dark(#d8e3e1,#24383c);--card:light-dark(#ffffff,#132024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
+a{color:var(--acc)}
+.band{padding-block:clamp(40px,6vw,84px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--acc)}
+.btn.p{background:var(--acc);color:var(--bg)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
+nav b{font-family:Sora,sans-serif;font-size:18px}
+nav b span{color:var(--acc)}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;color:var(--ink);text-decoration:none;font-weight:500;padding:10px 12px;border-radius:8px}
+nav .links a:hover{background:var(--soft)}
+@media(max-width:640px){nav .links a:not(.c){display:none}}
+</style>
+<nav><div class="wrap"><b>Kshitija<span>.</span></b><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="c" href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--soft)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px);margin:10px 0 16px}
+.hero .role{color:var(--acc);font-weight:600;font-size:17px}
+.hero p.lead{font-size:18px;color:var(--mut);max-width:34em;margin:0 0 26px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px}
+.hero .facts div{font-size:14px;color:var(--mut)}
+.hero .facts strong{display:block;font-family:Sora,sans-serif;font-size:26px;color:var(--ink)}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.art{max-width:480px;margin:0 auto}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <div class="role">AI &amp; Data Science Engineer &middot; Pune, India</div>
+    <h1>Hi, I&rsquo;m Kshitija Chature</h1>
+    <p class="lead">I build machine learning systems that explain their decisions, from detecting pneumonia in chest X-rays to verifying land records with AI. Final-year B.E. student, looking for my first role in Python, machine learning or AI development.</p>
+    <div class="cta">
+      <a class="btn p" href="#projects">See my projects</a>
+      <a class="btn" href="https://www.linkedin.com/in/kshitija20">LinkedIn</a>
+      <a class="btn" href="https://github.com/Kshiti200">GitHub</a>
+    </div>
+    <div class="facts">
+      <div><strong>8.14</strong>CGPA, B.E. AI &amp; DS</div>
+      <div><strong>SIH 2024</strong>National finalist</div>
+      <div><strong>89%</strong>Pneumonia model accuracy</div>
+    </div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 520 440">
+      <defs>
+        <linearGradient id="film" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a30"/><stop offset="1" stop-color="#0c1316"/></linearGradient>
+        <radialGradient id="heat" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3d2e" stop-opacity=".95"/><stop offset=".45" stop-color="#ffb01f" stop-opacity=".7"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></radialGradient>
+        <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef4f3"/></linearGradient>
+      </defs>
+      <ellipse cx="270" cy="415" rx="220" ry="16" fill="#0b6e6e" opacity=".12"/>
+      <g transform="rotate(-6 190 200)">
+        <rect x="40" y="30" width="270" height="330" rx="16" fill="url(#film)"/>
+        <rect x="40" y="30" width="270" height="330" rx="16" fill="none" stroke="#3b5058" stroke-width="2"/>
+        <path d="M175 70 V330" stroke="#8fa5ad" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+        <g fill="none" stroke="#c9d8dd" stroke-width="7" stroke-linecap="round" opacity=".7">
+          <path d="M168 110 C120 100 90 120 78 160"/><path d="M182 110 C230 100 260 120 272 160"/>
+          <path d="M168 145 C115 135 82 160 72 205"/><path d="M182 145 C235 135 268 160 278 205"/>
+          <path d="M168 182 C112 174 80 200 72 248"/><path d="M182 182 C238 174 270 200 278 248"/>
+          <path d="M168 220 C116 214 88 238 82 285"/><path d="M182 220 C234 214 262 238 268 285"/>
+        </g>
+        <path d="M95 300 C120 330 230 330 255 300" fill="none" stroke="#c9d8dd" stroke-width="6" opacity=".5"/>
+        <ellipse cx="228" cy="232" rx="62" ry="54" fill="url(#heat)"/>
+        <rect x="56" y="42" width="120" height="26" rx="6" fill="#ffffff" opacity=".12"/>
+        <text x="66" y="60" font-family="Inter,sans-serif" font-size="13" fill="#e9f2f4">Grad-CAM</text>
+        <rect x="64" y="318" width="114" height="30" rx="15" fill="#f2643d"/>
+        <text x="78" y="338" font-family="Inter,sans-serif" font-weight="600" font-size="13" fill="#fff">Pneumonia found</text>
+      </g>
+      <g transform="rotate(5 390 260)">
+        <rect x="282" y="150" width="200" height="245" rx="12" fill="#0b6e6e" opacity=".18" transform="translate(8 10)"/>
+        <rect x="282" y="150" width="200" height="245" rx="12" fill="url(#paper)" stroke="#c9dad7" stroke-width="2"/>
+        <text x="302" y="182" font-family="Sora,sans-serif" font-weight="700" font-size="16" fill="#15191c">7/12 Satbara</text>
+        <g fill="#c4d3d1"><rect x="302" y="198" width="150" height="8" rx="4"/><rect x="302" y="216" width="122" height="8" rx="4"/><rect x="302" y="234" width="140" height="8" rx="4"/><rect x="302" y="262" width="96" height="8" rx="4"/><rect x="302" y="280" width="130" height="8" rx="4"/></g>
+        <circle cx="432" cy="340" r="32" fill="#0b6e6e"/>
+        <path d="M418 340 l10 10 l20 -22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="302" y="336" font-family="Inter,sans-serif" font-size="12" fill="#4f5b60">AI check</text>
+        <text x="302" y="354" font-family="Inter,sans-serif" font-weight="600" font-size="13" fill="#0b6e6e">Verified</text>
+      </g>
+      <g transform="translate(330 46)">
+        <rect width="168" height="78" rx="14" fill="#ffffff" stroke="#c9dad7" stroke-width="2"/>
+        <circle cx="26" cy="26" r="9" fill="#0b6e6e"/><circle cx="26" cy="54" r="9" fill="#f2643d"/>
+        <path d="M35 26 H70 M35 54 H70 M70 26 C90 26 90 40 106 40 M70 54 C90 54 90 40 106 40" stroke="#9db6b3" stroke-width="3" fill="none"/>
+        <circle cx="114" cy="40" r="10" fill="#15191c"/>
+        <text x="130" y="45" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#15191c">ML</text>
+      </g>
+    </svg>
+  </div>
+</div></header>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px)}
+#about p{font-size:17px;margin:0 0 14px;max-width:38em}
+#about ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+#about li{display:flex;gap:14px;align-items:baseline}
+#about li b{flex:none;width:9px;height:9px;border-radius:50%;background:var(--acc);transform:translateY(-2px)}
+@media(max-width:760px){#about .wrap{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band"><div class="wrap">
+  <h2>About me</h2>
+  <div>
+    <p>I&rsquo;m a final-year Artificial Intelligence &amp; Data Science student at Amrutvahini College of Engineering. I enjoy taking a model from raw data to something a real person can trust, which is why most of my work focuses on explainable AI.</p>
+    <ul>
+      <li><b></b><span>Deep learning for medical images, with attention mechanisms and Grad-CAM explanations.</span></li>
+      <li><b></b><span>Machine learning and LLMs for real-world verification problems, like land records.</span></li>
+      <li><b></b><span>Web development experience from my internship at Mahendra Technosoft.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+#projects{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pj{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.pj.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.pj h3{font-size:21px}
+.pj .tag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:999px}
+.pj p{margin:0;color:var(--mut)}
+.pj ul{margin:0;padding-left:18px;color:var(--mut)}
+.pj li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.pj a.more{font-weight:600;margin-top:auto;text-decoration:none}
+.flow{display:grid;gap:10px}
+.flow div{display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:12px;padding:12px 14px}
+.flow i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--bg);font-style:normal;font-weight:700;display:grid;place-items:center;font-size:14px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.pj.big{grid-template-columns:1fr}}
+</style>
+<section id="projects" class="band"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="grid" id="pgrid">
+    <article class="pj big">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <span class="tag">Final year project</span>
+        <h3>BhumiRaksha: AI-powered land record verification</h3>
+        <p>An end-to-end system that checks Satbara (7/12) land record documents and tells applicants, in plain language, why a document passed or failed.</p>
+        <ul>
+          <li>Trained an XGBoost model to estimate the probability that a submitted document is AI-generated or tampered.</li>
+          <li>Integrated Google Gemini through its API to explain each result to the applicant.</li>
+        </ul>
+        <div class="chips"><span>Python</span><span>XGBoost</span><span>Google Gemini API</span><span>Explainable AI</span></div>
+      </div>
+      <div class="flow" aria-label="How BhumiRaksha works">
+        <div><i>1</i>Applicant uploads a 7/12 document</div>
+        <div><i>2</i>XGBoost scores how likely it is AI-generated</div>
+        <div><i>3</i>Gemini writes a plain-language reason</div>
+        <div><i>4</i>Applicant sees the result and why</div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+#experience .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,72px)}
+.job{border-left:3px solid var(--acc);padding-left:22px}
+.job h3{font-size:20px}
+.job .meta{color:var(--mut);margin:6px 0 12px}
+.job ul{margin:0;padding-left:18px}
+.job li{margin-bottom:6px}
+@media(max-width:760px){#experience .wrap{grid-template-columns:1fr}}
+</style>
+<section id="experience" class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="job">
+    <h3>Web Development Intern, Mahendra Technosoft Pvt. Ltd.</h3>
+    <div class="meta">January 2026 &middot; Pune</div>
+    <ul>
+      <li>Designed and built an end-to-end portfolio website, from UI/UX concept to live deployment.</li>
+      <li>Wrote JavaScript for interactive elements and animations, and applied responsive design and accessibility best practices.</li>
+      <li>Delivered a production-ready site within a fast-paced internship timeline.</li>
+    </ul>
+    <p style="margin:14px 0 0"><a href="https://kshitichature2005.wixstudio.com/my-site-7">View the internship website</a></p>
+  </div>
+</div></section>
+
+<style>
+#skills{background:var(--soft)}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sk div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.sk h3{font-size:16px;margin-bottom:12px;color:var(--acc)}
+@media(max-width:860px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.sk{grid-template-columns:1fr}}
+</style>
+<section id="skills" class="band"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk" id="skgrid"></div>
+</div></section>
+
+<style>
+#edu .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#edu .col h2{font-size:clamp(24px,3vw,30px);margin-bottom:16px}
+.ed{padding:16px 0;border-top:1px solid var(--line)}
+.ed b{display:block}
+.ed span{color:var(--mut);font-size:15px}
+.ed strong{font-family:Sora,sans-serif;color:var(--acc)}
+@media(max-width:860px){#edu .wrap{grid-template-columns:1fr}}
+</style>
+<section id="edu" class="band"><div class="wrap">
+  <div class="col"><h2>Education</h2>
+    <div class="ed"><b>B.E., Artificial Intelligence &amp; Data Science</b><span>Amrutvahini College of Engineering &middot; 2023&ndash;2027</span><br><strong>CGPA 8.14</strong> <span>(up to 3rd year)</span></div>
+    <div class="ed"><b>Higher Secondary Certificate</b><span>Vijayamala Junior College of Science and Commerce</span><br><strong>73.00%</strong></div>
+    <div class="ed"><b>Secondary School Certificate</b><span>St. Joseph English Medium School, Shirur</span><br><strong>82.00%</strong></div>
+  </div>
+  <div class="col"><h2>Achievements</h2>
+    <div class="ed"><b>National Finalist, Smart India Hackathon 2024</b><span>Selected among national finalists in the Government of India&rsquo;s hackathon for an AI-based solution. Led data collection and model development.</span></div>
+    <div class="ed"><b>National Service Scheme (NSS) Volunteer</b><span>Community welfare initiatives and awareness campaigns.</span></div>
+  </div>
+  <div class="col"><h2>Certification</h2>
+    <div class="ed"><b>Oracle Cloud Infrastructure 2025 AI Foundations Associate</b><span>Oracle &middot; Issued October 2025<br>Credential ID 102926765OCI25AICFA</span></div>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--acc);color:var(--bg)}
+#contact h2{color:var(--bg)}
+#contact p{font-size:18px;max-width:34em;margin:0 0 26px;opacity:.92}
+.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ct a{display:block;background:color-mix(in srgb,var(--bg) 14%,transparent);border:1px solid color-mix(in srgb,var(--bg) 35%,transparent);color:var(--bg);text-decoration:none;border-radius:16px;padding:18px 20px;min-height:44px}
+.ct a span{display:block;font-size:14px;opacity:.8}
+.ct a b{font-size:17px;overflow-wrap:anywhere}
+.ct a:focus-visible{outline:3px solid var(--bg);outline-offset:3px}
+@media(max-width:760px){.ct{grid-template-columns:1fr}}
+footer{padding:22px max(5vw,16px);text-align:center;color:var(--mut);font-size:14px}
+</style>
+<section id="contact" class="band"><div class="wrap">
+  <h2>Let&rsquo;s work together</h2>
+  <p>I&rsquo;m open to full-time roles and internships in Python, machine learning, AI and web development, based in Pune.</p>
+  <div class="ct">
+    <a href="mailto:kshitichature@gmail.com"><span>Email</span><b>kshitichature@gmail.com</b></a>
+    <a href="https://www.linkedin.com/in/kshitija20"><span>LinkedIn</span><b>linkedin.com/in/kshitija20</b></a>
+    <a href="https://github.com/Kshiti200"><span>GitHub</span><b>github.com/Kshiti200</b></a>
+  </div>
+</div></section>
+<footer>&copy; 2026 Kshitija Chature</footer>
+
+<script>
+{
+const P=[
+ {t:'Explainable attention-based CNN for pneumonia',d:'Detects pneumonia from chest X-rays and shows doctors which lung regions drove each prediction.',b:['89% test accuracy, evaluated with a confusion matrix and recall.','CLAHE preprocessing and CBAM channel and spatial attention.','Grad-CAM heat maps for explainable predictions.'],s:['Python','TensorFlow/Keras','CNN','CBAM','Grad-CAM','OpenCV'],u:'https://github.com/Kshiti200/Explainable-attention-based-CNN-to-predict-pneumonia'},
+ {t:'K-Nearest Neighbors in JavaScript',d:'A KNN classifier written from scratch, without ML libraries.',b:['Data preprocessing, distance calculation, neighbour selection and prediction.','Validated with accuracy-based evaluation.'],s:['JavaScript','KNN','Data processing'],u:'https://github.com/Kshiti200/Prediction-using-knn'},
+ {t:'Simpsons character classification',d:'A CNN image classifier that recognises characters from The Simpsons dataset.',b:['Transfer learning and data augmentation to improve generalisation.','Evaluated with accuracy, a confusion matrix and visualisations.'],s:['Python','TensorFlow/Keras','Transfer learning'],u:'https://github.com/Kshiti200/simpson_char_prediction'}
+];
+document.getElementById('pgrid').insertAdjacentHTML('beforeend',P.map(p=>`<article class="pj"><h3>${p.t}</h3><p>${p.d}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="chips">${p.s.map(x=>`<span>${x}</span>`).join('')}</div><a class="more" href="${p.u}">View code on GitHub &rarr;</a></article>`).join(''));
+const S=[
+ ['Programming','Python, C++, JavaScript, HTML, CSS'],
+ ['Machine learning','TensorFlow, Keras, PyTorch, XGBoost, NumPy, Pandas'],
+ ['Computer vision','CNNs, attention (CBAM), Grad-CAM, OpenCV, CLAHE'],
+ ['Generative AI & NLP','LLM integration with the Google Gemini API, spaCy'],
+ ['Data','MySQL, Pandas, Matplotlib, Seaborn, Microsoft Excel'],
+ ['Tools','Git, GitHub, VS Code, PyCharm, Wix Studio, Lovable Studio']
+];
+document.getElementById('skgrid').innerHTML=S.map(([h,t])=>`<div><h3>${h}</h3>${t}</div>`).join('');
+}
+</script>
+</body>
+</html>
