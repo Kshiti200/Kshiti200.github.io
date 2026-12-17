@@ -1,140 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kshitija Chature portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for an AI and data science engineering student. It presents projects in explainable deep learning, machine learning and generative AI, along with skills, internship, education and contact links. Always-light, clean layout with a teal accent and an illustrated hero showing an X-ray heat map and a verified land document. Also known as a developer portfolio or personal website.">
+<title>Kshitija Chature | Machine Learning &amp; Computer Vision</title>
+<meta name="description" content="Kshitija Chature, final-year AI and Data Science student in Pune. Explore computer vision experiments, Python projects and internship experience.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@500;600;700&amp;display=swap">
 <style>
-:root{color-scheme:light;--bg:light-dark(#ffffff,#0e1517);--soft:light-dark(#e8f5f2,#13262a);--ink:light-dark(#15191c,#e9efee);--mut:light-dark(#4f5b60,#a7b5b8);--acc:light-dark(#0b6e6e,#4fd1c1);--warm:light-dark(#f2643d,#ff8a66);--line:light-dark(#d8e3e1,#24383c);--card:light-dark(#ffffff,#132024)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+:root{--ink:#112f32;--mut:#465f61;--acc:#086b60;--soft:#e8f5f2;--bg:white;--line:#d8e3e1;--card:white;--paper:#f8faf7;--mint:#b6f1cf}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
-a{color:var(--acc)}
-.band{padding-block:clamp(40px,6vw,84px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--acc)}
-.btn.p{background:var(--acc);color:var(--bg)}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
-</head>
-<body>
-
-<style>
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
-nav b{font-family:Sora,sans-serif;font-size:18px}
-nav b span{color:var(--acc)}
-nav .links{display:flex;gap:4px;overflow-x:auto}
-nav .links a{flex:none;color:var(--ink);text-decoration:none;font-weight:500;padding:10px 12px;border-radius:8px}
-nav .links a:hover{background:var(--soft)}
-@media(max-width:640px){nav .links a:not(.c){display:none}}
-</style>
-<nav><div class="wrap"><b>Kshitija<span>.</span></b><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="c" href="#contact">Contact</a></div></div></nav>
-
-<style>
-.hero{background:var(--soft)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(36px,5.4vw,56px);margin:10px 0 16px}
-.hero .role{color:var(--acc);font-weight:600;font-size:17px}
-.hero p.lead{font-size:18px;color:var(--mut);max-width:34em;margin:0 0 26px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px}
-.hero .facts div{font-size:14px;color:var(--mut)}
-.hero .facts strong{display:block;font-family:Sora,sans-serif;font-size:26px;color:var(--ink)}
-.art svg{width:100%;height:auto;display:block}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.art{max-width:480px;margin:0 auto}}
-</style>
-<header class="band hero"><div class="wrap">
-  <div>
-    <div class="role">AI &amp; Data Science Engineer &middot; Pune, India</div>
-    <h1>Hi, I&rsquo;m Kshitija Chature</h1>
-    <p class="lead">I build machine learning systems that explain their decisions, from detecting pneumonia in chest X-rays to verifying land records with AI. Final-year B.E. student, looking for my first role in Python, machine learning or AI development.</p>
-    <div class="cta">
-      <a class="btn p" href="#projects">See my projects</a>
-      <a class="btn" href="https://www.linkedin.com/in/kshitija20">LinkedIn</a>
-      <a class="btn" href="https://github.com/Kshiti200">GitHub</a>
-    </div>
-    <div class="facts">
-      <div><strong>8.14</strong>CGPA, B.E. AI &amp; DS</div>
-      <div><strong>SIH 2024</strong>National finalist</div>
-      <div><strong>89%</strong>Pneumonia model accuracy</div>
-    </div>
-  </div>
-  <div class="art" aria-hidden="true">
-    <svg viewBox="0 0 520 440">
-      <defs>
-        <linearGradient id="film" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a30"/><stop offset="1" stop-color="#0c1316"/></linearGradient>
-        <radialGradient id="heat" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3d2e" stop-opacity=".95"/><stop offset=".45" stop-color="#ffb01f" stop-opacity=".7"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></radialGradient>
-        <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef4f3"/></linearGradient>
-      </defs>
-      <ellipse cx="270" cy="415" rx="220" ry="16" fill="#0b6e6e" opacity=".12"/>
-      <g transform="rotate(-6 190 200)">
-        <rect x="40" y="30" width="270" height="330" rx="16" fill="url(#film)"/>
-        <rect x="40" y="30" width="270" height="330" rx="16" fill="none" stroke="#3b5058" stroke-width="2"/>
-        <path d="M175 70 V330" stroke="#8fa5ad" stroke-width="10" stroke-linecap="round" opacity=".55"/>
-        <g fill="none" stroke="#c9d8dd" stroke-width="7" stroke-linecap="round" opacity=".7">
-          <path d="M168 110 C120 100 90 120 78 160"/><path d="M182 110 C230 100 260 120 272 160"/>
-          <path d="M168 145 C115 135 82 160 72 205"/><path d="M182 145 C235 135 268 160 278 205"/>
-          <path d="M168 182 C112 174 80 200 72 248"/><path d="M182 182 C238 174 270 200 278 248"/>
-          <path d="M168 220 C116 214 88 238 82 285"/><path d="M182 220 C234 214 262 238 268 285"/>
-        </g>
-        <path d="M95 300 C120 330 230 330 255 300" fill="none" stroke="#c9d8dd" stroke-width="6" opacity=".5"/>
-        <ellipse cx="228" cy="232" rx="62" ry="54" fill="url(#heat)"/>
-        <rect x="56" y="42" width="120" height="26" rx="6" fill="#ffffff" opacity=".12"/>
-        <text x="66" y="60" font-family="Inter,sans-serif" font-size="13" fill="#e9f2f4">Grad-CAM</text>
-        <rect x="64" y="318" width="114" height="30" rx="15" fill="#f2643d"/>
-        <text x="78" y="338" font-family="Inter,sans-serif" font-weight="600" font-size="13" fill="#fff">Pneumonia found</text>
-      </g>
-      <g transform="rotate(5 390 260)">
-        <rect x="282" y="150" width="200" height="245" rx="12" fill="#0b6e6e" opacity=".18" transform="translate(8 10)"/>
-        <rect x="282" y="150" width="200" height="245" rx="12" fill="url(#paper)" stroke="#c9dad7" stroke-width="2"/>
-        <text x="302" y="182" font-family="Sora,sans-serif" font-weight="700" font-size="16" fill="#15191c">7/12 Satbara</text>
-        <g fill="#c4d3d1"><rect x="302" y="198" width="150" height="8" rx="4"/><rect x="302" y="216" width="122" height="8" rx="4"/><rect x="302" y="234" width="140" height="8" rx="4"/><rect x="302" y="262" width="96" height="8" rx="4"/><rect x="302" y="280" width="130" height="8" rx="4"/></g>
-        <circle cx="432" cy="340" r="32" fill="#0b6e6e"/>
-        <path d="M418 340 l10 10 l20 -22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-        <text x="302" y="336" font-family="Inter,sans-serif" font-size="12" fill="#4f5b60">AI check</text>
-        <text x="302" y="354" font-family="Inter,sans-serif" font-weight="600" font-size="13" fill="#0b6e6e">Verified</text>
-      </g>
-      <g transform="translate(330 46)">
-        <rect width="168" height="78" rx="14" fill="#ffffff" stroke="#c9dad7" stroke-width="2"/>
-        <circle cx="26" cy="26" r="9" fill="#0b6e6e"/><circle cx="26" cy="54" r="9" fill="#f2643d"/>
-        <path d="M35 26 H70 M35 54 H70 M70 26 C90 26 90 40 106 40 M70 54 C90 54 90 40 106 40" stroke="#9db6b3" stroke-width="3" fill="none"/>
-        <circle cx="114" cy="40" r="10" fill="#15191c"/>
-        <text x="130" y="45" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#15191c">ML</text>
-      </g>
-    </svg>
-  </div>
-</div></header>
-
-<style>
-#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px)}
-#about p{font-size:17px;margin:0 0 14px;max-width:38em}
-#about ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}
-#about li{display:flex;gap:14px;align-items:baseline}
-#about li b{flex:none;width:9px;height:9px;border-radius:50%;background:var(--acc);transform:translateY(-2px)}
-@media(max-width:760px){#about .wrap{grid-template-columns:1fr}}
-</style>
-<section id="about" class="band"><div class="wrap">
-  <h2>About me</h2>
-  <div>
-    <p>I&rsquo;m a final-year Artificial Intelligence &amp; Data Science student at Amrutvahini College of Engineering. I enjoy taking a model from raw data to something a real person can trust, which is why most of my work focuses on explainable AI.</p>
-    <ul>
-      <li><b></b><span>Deep learning for medical images, with attention mechanisms and Grad-CAM explanations.</span></li>
-      <li><b></b><span>Machine learning and LLMs for real-world verification problems, like land records.</span></li>
-      <li><b></b><span>Web development experience from my internship at Mahendra Technosoft.</span></li>
-    </ul>
-  </div>
-</div></section>
-
-<style>
-#projects{background:var(--soft)}
+html{scroll-padding-top:90px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:var(--acc);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:3px solid #d87c24;outline-offset:5px}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.13;margin:0}
+h1,h2,.brand{letter-spacing:-.055em}
+h2{font-size:clamp(32px,4vw,48px);margin-bottom:30px}
+h3{font-size:clamp(21px,2.1vw,27px);letter-spacing:-.035em}
+p{margin:14px 0;color:var(--mut)}
+.wrap{width:min(1120px,89%);margin:auto}
+nav,.navlinks,.actions,.foot,.brand,.links{display:flex;align-items:center}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+nav,.foot{justify-content:space-between;gap:18px}
+nav{min-height:76px}
+.brand{font:700 18px Sora,system-ui,sans-serif;gap:11px;color:var(--ink)}
+.brand svg{width:37px;height:37px}
+nav a,.actions a,.links a,.card a,.foot a{text-decoration:none;font-weight:600}
+.navlinks{gap:clamp(16px,3vw,40px);font-size:14px}
+.navlinks a{color:var(--ink)}
+.navlinks .contact{background:#123c3b;color:white;padding:10px 19px;border-radius:30px}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:6%;align-items:center;padding:clamp(50px,5vw,76px) 0}
+.eyebrow,.label{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--acc)}
+.eyebrow{display:flex;align-items:center;gap:11px}
+.eyebrow:before{content:"";width:9px;height:9px;border-radius:50%;background:#14875c;box-shadow:0 0 0 5px #dbf2e6;margin-left:5px}
+h1{font-size:clamp(58px,6.7vw,94px);line-height:1.01;margin:22px 0 19px}
+h1 span{display:block;color:var(--acc)}
+.role{font-size:clamp(17px,1.52vw,22px);font-weight:600;color:var(--ink);letter-spacing:-.025em}
+.intro{font-size:17px;max-width:535px;line-height:1.68}
+.actions,.links{gap:22px;flex-wrap:wrap;font-size:15px;margin-top:27px}
+.btn{display:inline-flex;align-items:center;gap:22px;padding:13px 22px;background:var(--acc);border-radius:8px;color:white}
+.btn:hover,.contact:hover{background:#104b45;text-decoration:none}
+.picture{position:relative;width:min(94%,385px);justify-self:center;isolation:isolate;margin:0}
+.picture:before{content:"";position:absolute;inset:5% -5% -4% 5%;border-radius:46% 46% 22px 22px;background:#b8e3d2;z-index:-1}
+.picture:after{content:"";position:absolute;top:6%;right:-6%;width:26%;height:24%;background:radial-gradient(#39877b 1.6px,transparent 1.8px) 0 0/13px 13px;z-index:-2}
+.picture img{display:block;width:100%;height:auto;border-radius:48% 48% 18px 18px}
+.picture figcaption{position:absolute;bottom:6%;left:-6%;display:flex;align-items:center;gap:8px;padding:10px 16px;background:white;border-radius:9px;box-shadow:0 7px 22px #122e2b20;font-size:14px;font-weight:600}
+.facts{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:22px;border-block:1px solid var(--line);padding:26px 0}
+.facts div+div{border-left:1px solid var(--line);padding-left:12%}
+.facts b,.facts span{display:block}
+.facts b{font:600 clamp(17px,1.65vw,22px) Sora,system-ui,sans-serif;letter-spacing:-.04em}
+.facts span{margin-top:5px;font-size:14px;color:var(--mut)}
+.band{padding-block:clamp(52px,6vw,84px)}
+.label{display:block;margin-bottom:12px}
+.feature{background:#103937;color:#fff;display:grid;grid-template-columns:1.18fr 1fr;gap:6%;align-items:center;padding:clamp(24px,4vw,50px);border-radius:20px;margin-bottom:20px}
+.feature h3{font-size:clamp(27px,2.65vw,38px)}
+.feature p{color:#d5e7e4}
+.feature a,.feature .label{color:var(--mint)}
+.feature .links{margin-top:18px}
+.matrix{background:#ffffff09;border:1px solid #ffffff33;padding:22px;border-radius:14px}
+table{width:100%;border-spacing:4px;table-layout:fixed;text-align:center}
+caption{text-align:left;font-weight:600;padding:0 0 12px 4px}
+th{font-size:12px;font-weight:500;line-height:1.4;color:#deeeeb;overflow-wrap:anywhere}
+th[scope=row]{text-align:left}
+td{font:600 23px Sora,system-ui,sans-serif;padding:14px 0;border-radius:6px;color:#0c3534;background:#b6f1cf}
+td.error{background:#ffdfcb}
+.matrix small{display:block;margin:10px 4px 0;color:#d4e4e0;font-size:12px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column}
+.card a{margin-top:auto;padding-top:8px;align-self:start}
+.card p{margin-bottom:15px}
+.card .label{font-size:11px}
+details{margin:0 0 10px;color:var(--mut);font-size:14px}
+summary{cursor:pointer;color:var(--acc);font-weight:600}
+details p{margin:7px 0}
+#experience{background:white;border-block:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1.7fr;gap:6%}
+#skills{padding-top:32px;margin-top:38px;border-top:1px solid var(--line)}
+dl{margin:0}
+dt{font-weight:700}
+dd{color:var(--mut);margin:2px 0 15px}
+.education{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:4%}
+.col h2{font-size:24px;margin-bottom:22px}
+.ed{margin-bottom:18px;color:var(--mut);font-size:14px}
+.ed b{display:block;font-size:16px;color:var(--ink);line-height:1.45;margin-bottom:6px}
+footer{background:#103937;color:white}
+footer a,footer .label{color:var(--mint)}
+footer h2{margin-bottom:20px}
+footer .email{font-size:clamp(18px,3.8vw,40px);letter-spacing:-.035em;overflow-wrap:anywhere}
+.foot{border-top:1px solid #ffffff40;margin-top:40px;padding-top:20px;font-size:14px;flex-wrap:wrap}
+.foot .links{margin:0}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pj{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
 .pj.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
@@ -150,9 +107,125 @@ nav .links a:hover{background:var(--soft)}
 .flow div{display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:12px;padding:12px 14px}
 .flow i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--bg);font-style:normal;font-weight:700;display:grid;place-items:center;font-size:14px}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.pj.big{grid-template-columns:1fr}}
+
+@media(max-width:850px){
+ .hero{grid-template-columns:1.3fr 1fr;gap:4%}
+ .feature,.split,.education{grid-template-columns:1fr;gap:24px}
+ .split h2{margin:0}
+ .brand span{display:none}
+ .matrix{max-width:510px}
+ .actions{gap:15px}
+}
+@media(max-width:680px){
+ nav{min-height:64px;gap:9px}
+ .navlinks{gap:15px;font-size:13px}
+ .navlinks .contact{padding:8px 13px}
+ .navlinks .skillsnav{display:none}
+ .hero{display:flex;flex-direction:column;align-items:stretch;gap:28px;padding:36px 0 42px}
+ .hero-copy{display:grid;grid-template-columns:1fr 31%;align-items:center}
+ .hero-copy>*{grid-column:1/-1}
+ .picture{display:none}
+ .mobilepic{display:block;width:100%;height:auto;grid-column:2;grid-row:2;border-radius:50%;aspect-ratio:1;object-fit:cover;object-position:50% 28%;border:3px solid white;box-shadow:0 0 0 3px #abd9c6}
+ h1{grid-column:1;grid-row:2;font-size:clamp(38px,11.3vw,62px);margin-block:20px}
+ .role{font-size:16px;margin:0}
+ .intro{font-size:16px}
+ .actions{margin-top:9px;font-size:14px;gap:16px}
+ .btn{padding:12px 15px;gap:10px}
+ .facts{grid-template-columns:1fr 1fr;gap:18px}
+ .facts div:first-child{grid-column:1/-1}
+ .facts div:nth-child(2){border:0;padding:0}
+ .facts span{font-size:13px}
+ .cards{grid-template-columns:1fr}
+ .matrix{padding:12px}
+ .feature{padding:22px 17px}
+ .feature .links{gap:12px;font-size:14px}
+ .education{gap:15px}
+ .foot{gap:20px}
+}
+@media(min-width:681px){.mobilepic{display:none}}
+@media(max-width:375px){.navlinks{gap:9px}.actions{gap:10px}.brand svg{width:30px}.navlinks .contact{padding:7px 9px}}
 </style>
-<section id="projects" class="band"><div class="wrap">
+</head>
+<body id="top">
+<header>
+<nav class="wrap" aria-label="Main">
+  <a class="brand" href="#top" aria-label="Kshitija Chature, home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#086b60"/><path d="M12 9v22M28 9 13 22m5-4 10 13" fill="none" stroke="white" stroke-width="3.3"/><circle cx="30" cy="29" r="3" fill="#b6f1cf"/></svg>
+    <span>Kshitija Chature</span>
+  </a>
+  <div class="navlinks"><a href="#projects">Projects</a><a href="#experience">Experience</a><a class="skillsnav" href="#skills">Skills</a><a class="contact" href="#contact">Contact ↗</a></div>
+</nav>
+</header>
+<main>
+<section class="hero wrap" id="about">
+  <div class="hero-copy">
+    <div class="eyebrow">Available for internships</div>
+    <h1>Kshitija <span>Chature</span></h1>
+    <img class="mobilepic" src="kshitija-chature.jpg" width="1024" height="1280" alt="Kshitija Chature">
+    <p class="role">Machine learning · Computer vision · Python</p>
+    <p class="intro">I’m a final-year AI and Data Science student at Amrutvahini College of Engineering. I build image classifiers and study where they go wrong, from hand-drawn sketches to chest X-rays.</p>
+    <div class="actions"><a class="btn" href="#projects">View projects <span aria-hidden="true">↓</span></a><a href="https://github.com/Kshiti200">GitHub ↗</a><a href="https://www.linkedin.com/in/kshitija20/">LinkedIn ↗</a></div>
+  </div>
+  <figure class="picture">
+    <img src="kshitija-chature.jpg" width="1024" height="1280" alt="Kshitija Chature">
+    <figcaption><svg width="17" height="20" viewBox="0 0 20 24" fill="none" stroke="#086b60" stroke-width="2" aria-hidden="true"><path d="M10 22S2 14 2 10a8 8 0 0 1 16 0c0 4-8 12-8 12Z"/><circle cx="10" cy="10" r="3"/></svg>Pune, India</figcaption>
+  </figure>
+</section>
+<div class="facts wrap">
+  <div><b>National finalist</b><span>Smart India Hackathon 2024</span></div>
+  <div><b>8.14 CGPA</b><span>Through year three</span></div>
+  <div><b>Class of 2027</b><span>B.E. in AI &amp; Data Science</span></div>
+</div>
+<section class="band wrap" id="projects">
+  <span class="label">Selected work</span>
   <h2>Projects</h2>
+  <article class="feature">
+    <div>
+      <span class="label">Computer vision · TensorFlow · OpenCV</span>
+      <h3>Explaining chest X-ray predictions</h3>
+      <p>I built a CNN with channel attention and used Grad-CAM to see which image regions influenced the pneumonia score.</p>
+      <p>The one-epoch baseline classified <strong>530 of 624 test images correctly (84.94%)</strong>. It missed 15 pneumonia cases and flagged 79 normal images. This educational model is not intended for diagnosis.</p>
+      <div class="links"><a href="https://github.com/Kshiti200/Explainable-attention-based-CNN-to-predict-pneumonia">View repository ↗</a><a href="https://github.com/Kshiti200/Explainable-attention-based-CNN-to-predict-pneumonia/blob/main/results/baseline.json">Full metrics ↗</a></div>
+    </div>
+    <div class="matrix">
+      <table><caption>Test results · 624 images</caption>
+        <thead><tr><th scope="col">Actual ↓</th><th scope="col">Predicted normal</th><th scope="col">Predicted pneumonia</th></tr></thead>
+        <tbody><tr><th scope="row">Normal</th><td>155</td><td class="error">79</td></tr>
+        <tr><th scope="row">Pneumonia</th><td class="error">15</td><td>375</td></tr></tbody>
+      </table>
+      <small>Pneumonia class · 82.60% precision · 96.15% recall · 88.86% F1</small>
+    </div>
+  </article>
+  <div class="cards">
+    <article class="card">
+      <span class="label">JavaScript · KNN</span>
+      <h3>Recognising sketches with two features</h3>
+      <p>Can width and height distinguish eight kinds of sketches? I built a 50-neighbour classifier that got 159 of 444 test drawings right (35.81%).</p>
+      <details><summary>What the model missed</summary><p>It recognised 38 of 56 clocks but only 4 of 55 houses. Different shapes can share the same bounding box. Some of the original drawing assets are missing from the demo.</p></details>
+      <a href="https://github.com/Kshiti200/Prediction-using-knn" aria-label="View Recognising sketches with two features on GitHub">View repository ↗</a>
+    </article>
+    <article class="card">
+      <span class="label">Python · Keras · OpenCV</span>
+      <h3>Classifying Simpsons characters</h3>
+      <p>I trained a CNN from scratch on 1,950 grayscale images across ten classes. Validation accuracy stayed at 59.08% for all 12 recorded epochs.</p>
+      <details><summary>Why class balance matters</summary><p>One character accounted for 1,206 of the 1,950 images. The validation split needs its own majority-class comparison before drawing conclusions about performance.</p></details>
+      <a href="https://github.com/Kshiti200/simpson_char_prediction" aria-label="View Classifying Simpsons characters on GitHub">View repository ↗</a>
+    </article>
+    <article class="card">
+      <span class="label">Python · argparse · REST API</span>
+      <h3>Binance Futures Testnet CLI</h3>
+      <p>I built a command-line client for market and limit orders on the testnet. Input checks catch invalid quantities and missing limit prices before an API request.</p>
+      <details><summary>How the client is organised</summary><p>Separate modules handle argument validation, API calls and logging. The client submits individual testnet orders and does not automate a trading strategy.</p></details>
+      <a href="https://github.com/Kshiti200/trading_bot" aria-label="View Binance Futures Testnet CLI on GitHub">View repository ↗</a>
+    </article>
+    <article class="card">
+      <span class="label">HTML · CSS · JavaScript</span>
+      <h3>FitConnect fitness prototype</h3>
+      <p>I designed five mobile screen layouts and built navigation between the dashboard, workouts, community and profile using JavaScript.</p>
+      <details><summary>Prototype scope</summary><p>The interface uses sample activity data. The Goals layout exists separately and is not linked in the current navigation.</p></details>
+      <a href="https://github.com/Kshiti200/uiux" aria-label="View FitConnect fitness prototype on GitHub">View repository ↗</a>
+    </article>
+  </div>
   <div class="grid" id="pgrid">
     <article class="pj big">
       <div style="display:flex;flex-direction:column;gap:12px">
@@ -173,55 +246,29 @@ nav .links a:hover{background:var(--soft)}
       </div>
     </article>
   </div>
-</div></section>
-
-<style>
-#experience .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,72px)}
-.job{border-left:3px solid var(--acc);padding-left:22px}
-.job h3{font-size:20px}
-.job .meta{color:var(--mut);margin:6px 0 12px}
-.job ul{margin:0;padding-left:18px}
-.job li{margin-bottom:6px}
-@media(max-width:760px){#experience .wrap{grid-template-columns:1fr}}
-</style>
-<section id="experience" class="band"><div class="wrap">
-  <h2>Experience</h2>
-  <div class="job">
-    <h3>Web Development Intern, Mahendra Technosoft Pvt. Ltd.</h3>
-    <div class="meta">January 2026 &middot; Pune</div>
-    <ul>
-      <li>Designed and built an end-to-end portfolio website, from UI/UX concept to live deployment.</li>
-      <li>Wrote JavaScript for interactive elements and animations, and applied responsive design and accessibility best practices.</li>
-      <li>Delivered a production-ready site within a fast-paced internship timeline.</li>
-    </ul>
-    <p style="margin:14px 0 0"><a href="https://kshitichature2005.wixstudio.com/my-site-7">View the internship website</a></p>
+</section>
+<section class="band" id="experience">
+  <div class="wrap split">
+    <h2>Experience</h2>
+    <div>
+      <span class="label">January 2026 · Pune</span>
+      <h3>Web Development Intern</h3>
+      <p><strong>Mahendra Technosoft Pvt. Ltd.</strong></p>
+      <p>I designed and deployed a responsive portfolio website, from the first interface layouts to JavaScript interactions and animations.</p>
+      <a href="https://kshitichature2005.wixstudio.com/my-site-7">Visit the internship project ↗</a>
+    </div>
   </div>
-</div></section>
-
-<style>
-#skills{background:var(--soft)}
-.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.sk div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.sk h3{font-size:16px;margin-bottom:12px;color:var(--acc)}
-@media(max-width:860px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.sk{grid-template-columns:1fr}}
-</style>
-<section id="skills" class="band"><div class="wrap">
-  <h2>Skills</h2>
-  <div class="sk" id="skgrid"></div>
-</div></section>
-
-<style>
-#edu .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-#edu .col h2{font-size:clamp(24px,3vw,30px);margin-bottom:16px}
-.ed{padding:16px 0;border-top:1px solid var(--line)}
-.ed b{display:block}
-.ed span{color:var(--mut);font-size:15px}
-.ed strong{font-family:Sora,sans-serif;color:var(--acc)}
-@media(max-width:860px){#edu .wrap{grid-template-columns:1fr}}
-</style>
-<section id="edu" class="band"><div class="wrap">
-  <div class="col"><h2>Education</h2>
+  <div class="wrap split" id="skills">
+    <h2>Technical skills</h2>
+    <dl>
+      <dt>Machine learning &amp; data science</dt><dd>Python, TensorFlow, Keras, scikit-learn, NumPy, pandas, Matplotlib</dd>
+      <dt>Computer vision</dt><dd>OpenCV, image preprocessing, convolutional networks, channel attention, Grad-CAM</dd>
+      <dt>Software development</dt><dd>Git, command-line tools, API integration, JavaScript, HTML, CSS, MySQL</dd>
+    </dl>
+  </div>
+</section>
+<section id="edu" class="band wrap education">
+<div class="col"><h2>Education</h2>
     <div class="ed"><b>B.E., Artificial Intelligence &amp; Data Science</b><span>Amrutvahini College of Engineering &middot; 2023&ndash;2027</span><br><strong>CGPA 8.14</strong> <span>(up to 3rd year)</span></div>
     <div class="ed"><b>Higher Secondary Certificate</b><span>Vijayamala Junior College of Science and Commerce</span><br><strong>73.00%</strong></div>
     <div class="ed"><b>Secondary School Certificate</b><span>St. Joseph English Medium School, Shirur</span><br><strong>82.00%</strong></div>
@@ -233,49 +280,17 @@ nav .links a:hover{background:var(--soft)}
   <div class="col"><h2>Certification</h2>
     <div class="ed"><b>Oracle Cloud Infrastructure 2025 AI Foundations Associate</b><span>Oracle &middot; Issued October 2025<br>Credential ID 102926765OCI25AICFA</span></div>
   </div>
-</div></section>
 
-<style>
-#contact{background:var(--acc);color:var(--bg)}
-#contact h2{color:var(--bg)}
-#contact p{font-size:18px;max-width:34em;margin:0 0 26px;opacity:.92}
-.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.ct a{display:block;background:color-mix(in srgb,var(--bg) 14%,transparent);border:1px solid color-mix(in srgb,var(--bg) 35%,transparent);color:var(--bg);text-decoration:none;border-radius:16px;padding:18px 20px;min-height:44px}
-.ct a span{display:block;font-size:14px;opacity:.8}
-.ct a b{font-size:17px;overflow-wrap:anywhere}
-.ct a:focus-visible{outline:3px solid var(--bg);outline-offset:3px}
-@media(max-width:760px){.ct{grid-template-columns:1fr}}
-footer{padding:22px max(5vw,16px);text-align:center;color:var(--mut);font-size:14px}
-</style>
-<section id="contact" class="band"><div class="wrap">
-  <h2>Let&rsquo;s work together</h2>
-  <p>I&rsquo;m open to full-time roles and internships in Python, machine learning, AI and web development, based in Pune.</p>
-  <div class="ct">
-    <a href="mailto:kshitichature@gmail.com"><span>Email</span><b>kshitichature@gmail.com</b></a>
-    <a href="https://www.linkedin.com/in/kshitija20"><span>LinkedIn</span><b>linkedin.com/in/kshitija20</b></a>
-    <a href="https://github.com/Kshiti200"><span>GitHub</span><b>github.com/Kshiti200</b></a>
+</section>
+</main>
+<footer class="band" id="contact"><div class="wrap">
+  <span class="label">Pune, India · Open to internships</span>
+  <h2>Get in touch</h2>
+  <a class="email" href="mailto:kshitichature1@gmail.com">kshitichature1@gmail.com</a>
+  <div class="foot">
+    <span>© 2026 Kshitija Chature</span>
+    <div class="links"><a href="https://github.com/Kshiti200">GitHub ↗</a><a href="https://www.linkedin.com/in/kshitija20/">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
   </div>
-</div></section>
-<footer>&copy; 2026 Kshitija Chature</footer>
-
-<script>
-{
-const P=[
- {t:'Explainable attention-based CNN for pneumonia',d:'Detects pneumonia from chest X-rays and shows doctors which lung regions drove each prediction.',b:['89% test accuracy, evaluated with a confusion matrix and recall.','CLAHE preprocessing and CBAM channel and spatial attention.','Grad-CAM heat maps for explainable predictions.'],s:['Python','TensorFlow/Keras','CNN','CBAM','Grad-CAM','OpenCV'],u:'https://github.com/Kshiti200/Explainable-attention-based-CNN-to-predict-pneumonia'},
- {t:'K-Nearest Neighbors in JavaScript',d:'A KNN classifier written from scratch, without ML libraries.',b:['Data preprocessing, distance calculation, neighbour selection and prediction.','Validated with accuracy-based evaluation.'],s:['JavaScript','KNN','Data processing'],u:'https://github.com/Kshiti200/Prediction-using-knn'},
- {t:'Simpsons character classification',d:'A CNN image classifier that recognises characters from The Simpsons dataset.',b:['Transfer learning and data augmentation to improve generalisation.','Evaluated with accuracy, a confusion matrix and visualisations.'],s:['Python','TensorFlow/Keras','Transfer learning'],u:'https://github.com/Kshiti200/simpson_char_prediction'}
-];
-document.getElementById('pgrid').insertAdjacentHTML('beforeend',P.map(p=>`<article class="pj"><h3>${p.t}</h3><p>${p.d}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="chips">${p.s.map(x=>`<span>${x}</span>`).join('')}</div><a class="more" href="${p.u}">View code on GitHub &rarr;</a></article>`).join(''));
-const S=[
- ['Programming','Python, C++, JavaScript, HTML, CSS'],
- ['Machine learning','TensorFlow, Keras, PyTorch, XGBoost, NumPy, Pandas'],
- ['Computer vision','CNNs, attention (CBAM), Grad-CAM, OpenCV, CLAHE'],
- ['Generative AI & NLP','LLM integration with the Google Gemini API, spaCy'],
- ['Data','MySQL, Pandas, Matplotlib, Seaborn, Microsoft Excel'],
- ['Tools','Git, GitHub, VS Code, PyCharm, Wix Studio, Lovable Studio']
-];
-document.getElementById('skgrid').innerHTML=S.map(([h,t])=>`<div><h3>${h}</h3>${t}</div>`).join('');
-}
-</script>
+</div></footer>
 </body>
 </html>

@@ -6,8 +6,8 @@ A single-page website presenting my AI and data science projects, web developmen
 
 ## Implementation
 
-[The page](index.html) combines HTML, responsive CSS, an inline SVG illustration and JavaScript. The navigation links jump to sections on the same page. JavaScript renders the project cards and skill groups from data stored in the file.
+[The page](index.html) uses responsive CSS and semantic HTML. The portrait is stored alongside the page in [kshitija-chature.jpg](kshitija-chature.jpg). Expandable project notes use native HTML controls. The results table includes labelled rows and columns for screen readers.
 
 ## Local preview
 
-Open `index.html` in a browser with JavaScript enabled. No build step is required. The site uses GitHub Pages for hosting and loads fonts from Google Fonts.
+Open `index.html` in a browser with the portrait in the same folder. No build step is required. GitHub Pages serves the site and Google Fonts provides the typefaces.
